@@ -1,0 +1,86 @@
+{
+  "run_at": "2026-12-02T23:44:47Z",
+  "sources_polled": 13,
+  "sources_failed": [
+    "harvey",
+    "jhana",
+    "spellbook",
+    "casetext_cocounsel",
+    "meity_dpdp",
+    "startup_india_seed"
+  ],
+  "entries": [
+    {
+      "source": "rbi_circulars",
+      "source_type": "page",
+      "title": "Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Guidelines, 2026",
+      "url": "NotificationUser.aspx?Id=13772&Mode=0",
+      "published": null,
+      "snippet": "Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Guidelines, 2026",
+      "hash": "sha1:c79a69532098d311"
+    },
+    {
+      "source": "rbi_circulars",
+      "source_type": "page",
+      "title": "Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Repeal Guidelines, 2026",
+      "url": "NotificationUser.aspx?Id=13771&Mode=0",
+      "published": null,
+      "snippet": "Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Repeal Guidelines, 2026",
+      "hash": "sha1:32f4fca694300293"
+    },
+    {
+      "source": "rbi_circulars",
+      "source_type": "page",
+      "title": "Compliance with Hon’ble Supreme Court Order dated April 30, 2025 in the matter of Pragya Prasun and Ors. vs Union of India and Ors. (W.P.(C) 289 of 2024) and Amar Jain vs Union of India and Ors. (W.P.(C) 49 of 2025)",
+      "url": "NotificationUser.aspx?Id=13770&Mode=0",
+      "published": null,
+      "snippet": "Compliance with Hon’ble Supreme Court Order dated April 30, 2025 in the matter of Pragya Prasun and Ors. vs Union of India and Ors. (W.P.(C) 289 of 2024) and Amar Jain vs Union of India and Ors. (W.P.(C) 49 of 2025)",
+      "hash": "sha1:04edef835b204448"
+    },
+    {
+      "source": "rbi_circulars",
+      "source_type": "page",
+      "title": "Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2026",
+      "url": "NotificationUser.aspx?Id=13769&Mode=0",
+      "published": null,
+      "snippet": "Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2026",
+      "hash": "sha1:27c6994b2e153d61"
+    },
+    {
+      "source": "rbi_circulars",
+      "source_type": "page",
+      "title": "Reserve Bank of India (Payment Banks - Know Your Customer) Amendment Directions, 2026",
+      "url": "NotificationUser.aspx?Id=13768&Mode=0",
+      "published": null,
+      "snippet": "Reserve Bank of India (Payment Banks - Know Your Customer) Amendment Directions, 2026",
+      "hash": "sha1:3443a60e1f77e115"
+    },
+    {
+      "source": "rbi_circulars",
+      "source_type": "page",
+      "title": "Reserve Bank of India (Urban Co-operative Banks - Know Your Customer) Second Amendment Directions, 2026",
+      "url": "NotificationUser.aspx?Id=13767&Mode=0",
+      "published": null,
+      "snippet": "Reserve Bank of India (Urban Co-operative Banks - Know Your Customer) Second Amendment Directions, 2026",
+      "hash": "sha1:db7249b21a70c9c3"
+    },
+    {
+      "source": "rbi_circulars",
+      "source_type": "page",
+      "title": "Reserve Bank of India (Regional Rural Banks - Know Your Customer) Second Amendment Directions, 2026",
+      "url": "NotificationUser.aspx?Id=13766&Mode=0",
+      "published": null,
+      "snippet": "Reserve Bank of India (Regional Rural Banks - Know Your Customer) Second Amendment Directions, 2026",
+      "hash": "sha1:515176341c0eaf9f"
+    },
+    {
+      "source": "rbi_circulars",
+      "source_type": "page",
+      "title": "Reserve Bank of India (Local Area Banks - Know Your Customer) Second Amendment Directions, 2026",
+      "url": "NotificationUser.aspx?Id=13765&Mode=0",
+      "published": null,
+      "snippet": "Reserve Bank of India (Local Area Banks - Know Your Customer) Second Amendment Directions, 2026",
+      "hash": "sha1:b681f17ad38d57d8"
+    }
+  ]
+}
