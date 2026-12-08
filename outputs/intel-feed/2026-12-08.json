@@ -1,0 +1,86 @@
+{
+  "run_at": "2026-12-08T12:44:33Z",
+  "sources_polled": 13,
+  "sources_failed": [
+    "harvey",
+    "jhana",
+    "spellbook",
+    "casetext_cocounsel",
+    "meity_dpdp",
+    "startup_india_seed"
+  ],
+  "entries": [
+    {
+      "source": "rbi_circulars",
+      "source_type": "page",
+      "title": "Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026",
+      "url": "NotificationUser.aspx?Id=13780&Mode=0",
+      "published": null,
+      "snippet": "Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026",
+      "hash": "sha1:845eeaff12945dc9"
+    },
+    {
+      "source": "rbi_circulars",
+      "source_type": "page",
+      "title": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
+      "url": "NotificationUser.aspx?Id=13779&Mode=0",
+      "published": null,
+      "snippet": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
+      "hash": "sha1:35a800335940fc62"
+    },
+    {
+      "source": "rbi_circulars",
+      "source_type": "page",
+      "title": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
+      "url": "NotificationUser.aspx?Id=13778&Mode=0",
+      "published": null,
+      "snippet": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
+      "hash": "sha1:7b70c47cd5c100cb"
+    },
+    {
+      "source": "rbi_circulars",
+      "source_type": "page",
+      "title": "Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate",
+      "url": "NotificationUser.aspx?Id=13777&Mode=0",
+      "published": null,
+      "snippet": "Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate",
+      "hash": "sha1:65c8b11a3633087c"
+    },
+    {
+      "source": "rbi_circulars",
+      "source_type": "page",
+      "title": "Standing Liquidity Facility for Primary Dealers",
+      "url": "NotificationUser.aspx?Id=13776&Mode=0",
+      "published": null,
+      "snippet": "Standing Liquidity Facility for Primary Dealers",
+      "hash": "sha1:b3bd75e18a4d55ff"
+    },
+    {
+      "source": "rbi_circulars",
+      "source_type": "page",
+      "title": "Liquidity Adjustment Facility- Change in rates",
+      "url": "NotificationUser.aspx?Id=13775&Mode=0",
+      "published": null,
+      "snippet": "Liquidity Adjustment Facility- Change in rates",
+      "hash": "sha1:411f33f551b3db99"
+    },
+    {
+      "source": "rbi_circulars",
+      "source_type": "page",
+      "title": "Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines, 2026",
+      "url": "NotificationUser.aspx?Id=13774&Mode=0",
+      "published": null,
+      "snippet": "Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines, 2026",
+      "hash": "sha1:c10315e26c87d87b"
+    },
+    {
+      "source": "rbi_circulars",
+      "source_type": "page",
+      "title": "Risk Management and Inter-Bank Dealings - Foreign Exchange Risk Reserve (FERR) – Amendment",
+      "url": "NotificationUser.aspx?Id=13773&Mode=0",
+      "published": null,
+      "snippet": "Risk Management and Inter-Bank Dealings - Foreign Exchange Risk Reserve (FERR) – Amendment",
+      "hash": "sha1:20a2f7b99a7d5254"
+    }
+  ]
+}
