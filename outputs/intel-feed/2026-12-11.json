@@ -1,0 +1,86 @@
+{
+  "run_at": "2026-12-11T17:32:04Z",
+  "sources_polled": 13,
+  "sources_failed": [
+    "harvey",
+    "jhana",
+    "spellbook",
+    "casetext_cocounsel",
+    "meity_dpdp",
+    "startup_india_seed"
+  ],
+  "entries": [
+    {
+      "source": "rbi_circulars",
+      "source_type": "page",
+      "title": "Reserve Bank of India (Rural Co-operative Banks – Concentration Risk Management) Repeal Directions, 2026",
+      "url": "NotificationUser.aspx?Id=13785&Mode=0",
+      "published": null,
+      "snippet": "Reserve Bank of India (Rural Co-operative Banks – Concentration Risk Management) Repeal Directions, 2026",
+      "hash": "sha1:91b2466ca02caa20"
+    },
+    {
+      "source": "rbi_circulars",
+      "source_type": "page",
+      "title": "Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) – Amendment Directions, 2026",
+      "url": "NotificationUser.aspx?Id=13784&Mode=0",
+      "published": null,
+      "snippet": "Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) – Amendment Directions, 2026",
+      "hash": "sha1:98ae9b4950a75ecf"
+    },
+    {
+      "source": "rbi_circulars",
+      "source_type": "page",
+      "title": "Reserve Bank of India (Rural Co-operative Banks - Concentration Risk Management) Directions, 2026",
+      "url": "NotificationUser.aspx?Id=13783&Mode=0",
+      "published": null,
+      "snippet": "Reserve Bank of India (Rural Co-operative Banks - Concentration Risk Management) Directions, 2026",
+      "hash": "sha1:e4f6aa28b37e0318"
+    },
+    {
+      "source": "rbi_circulars",
+      "source_type": "page",
+      "title": "Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026",
+      "url": "NotificationUser.aspx?Id=13782&Mode=0",
+      "published": null,
+      "snippet": "Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026",
+      "hash": "sha1:32c06d95d84a3f0f"
+    },
+    {
+      "source": "rbi_circulars",
+      "source_type": "page",
+      "title": "Re-organisation of districts in the NCT of Delhi - Lead Bank responsibility - North East district",
+      "url": "NotificationUser.aspx?Id=13781&Mode=0",
+      "published": null,
+      "snippet": "Re-organisation of districts in the NCT of Delhi - Lead Bank responsibility - North East district",
+      "hash": "sha1:6ff3332f229ca99e"
+    },
+    {
+      "source": "rbi_circulars",
+      "source_type": "page",
+      "title": "Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026",
+      "url": "NotificationUser.aspx?Id=13780&Mode=0",
+      "published": null,
+      "snippet": "Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026",
+      "hash": "sha1:845eeaff12945dc9"
+    },
+    {
+      "source": "rbi_circulars",
+      "source_type": "page",
+      "title": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
+      "url": "NotificationUser.aspx?Id=13779&Mode=0",
+      "published": null,
+      "snippet": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
+      "hash": "sha1:35a800335940fc62"
+    },
+    {
+      "source": "rbi_circulars",
+      "source_type": "page",
+      "title": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
+      "url": "NotificationUser.aspx?Id=13778&Mode=0",
+      "published": null,
+      "snippet": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
+      "hash": "sha1:7b70c47cd5c100cb"
+    }
+  ]
+}
