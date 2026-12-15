@@ -1,0 +1,50 @@
+{
+  "run_at": "2026-12-15T21:06:41Z",
+  "sources_polled": 13,
+  "sources_failed": [
+    "harvey",
+    "jhana",
+    "spellbook",
+    "casetext_cocounsel",
+    "meity_dpdp",
+    "startup_india_seed"
+  ],
+  "entries": [
+    {
+      "source": "rbi_circulars",
+      "source_type": "page",
+      "title": "Swap Facility for FCNR (B) Deposits",
+      "url": "NotificationUser.aspx?Id=13786&Mode=0",
+      "published": null,
+      "snippet": "Swap Facility for FCNR (B) Deposits",
+      "hash": "sha1:840ad4c0cc185845"
+    },
+    {
+      "source": "rbi_circulars",
+      "source_type": "page",
+      "title": "Reserve Bank of India (Rural Co-operative Banks – Concentration Risk Management) Repeal Directions, 2026",
+      "url": "NotificationUser.aspx?Id=13785&Mode=0",
+      "published": null,
+      "snippet": "Reserve Bank of India (Rural Co-operative Banks – Concentration Risk Management) Repeal Directions, 2026",
+      "hash": "sha1:91b2466ca02caa20"
+    },
+    {
+      "source": "rbi_circulars",
+      "source_type": "page",
+      "title": "Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) – Amendment Directions, 2026",
+      "url": "NotificationUser.aspx?Id=13784&Mode=0",
+      "published": null,
+      "snippet": "Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) – Amendment Directions, 2026",
+      "hash": "sha1:98ae9b4950a75ecf"
+    },
+    {
+      "source": "rbi_circulars",
+      "source_type": "page",
+      "title": "Reserve Bank of India (Rural Co-operative Banks - Concentration Risk Management) Directions, 2026",
+      "url": "NotificationUser.aspx?Id=13783&Mode=0",
+      "published": null,
+      "snippet": "Reserve Bank of India (Rural Co-operative Banks - Concentration Risk Management) Directions, 2026",
+      "hash": "sha1:e4f6aa28b37e0318"
+    }
+  ]
+}
