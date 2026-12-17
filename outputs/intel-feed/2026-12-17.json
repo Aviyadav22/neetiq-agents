@@ -1,0 +1,86 @@
+{
+  "run_at": "2026-12-17T07:59:23Z",
+  "sources_polled": 13,
+  "sources_failed": [
+    "harvey",
+    "jhana",
+    "spellbook",
+    "casetext_cocounsel",
+    "meity_dpdp",
+    "startup_india_seed"
+  ],
+  "entries": [
+    {
+      "source": "rbi_circulars",
+      "source_type": "page",
+      "title": "Reserve Bank of India (Rural Co-operative Banks - Branch Authorisation) Amendment Directions, 2026",
+      "url": "NotificationUser.aspx?Id=13793&Mode=0",
+      "published": null,
+      "snippet": "Reserve Bank of India (Rural Co-operative Banks - Branch Authorisation) Amendment Directions, 2026",
+      "hash": "sha1:ae648b439b9a6cb5"
+    },
+    {
+      "source": "rbi_circulars",
+      "source_type": "page",
+      "title": "Reserve Bank of India (Urban Co-operative Banks - Branch Authorisation) Amendment Directions, 2026",
+      "url": "NotificationUser.aspx?Id=13792&Mode=0",
+      "published": null,
+      "snippet": "Reserve Bank of India (Urban Co-operative Banks - Branch Authorisation) Amendment Directions, 2026",
+      "hash": "sha1:633fa293ac4548db"
+    },
+    {
+      "source": "rbi_circulars",
+      "source_type": "page",
+      "title": "Reserve Bank of India (Regional Rural Banks - Branch Authorisation) Amendment Directions, 2026",
+      "url": "NotificationUser.aspx?Id=13791&Mode=0",
+      "published": null,
+      "snippet": "Reserve Bank of India (Regional Rural Banks - Branch Authorisation) Amendment Directions, 2026",
+      "hash": "sha1:0a31941800db021f"
+    },
+    {
+      "source": "rbi_circulars",
+      "source_type": "page",
+      "title": "Reserve Bank of India (Local Area Banks - Branch Authorisation) Amendment Directions, 2026",
+      "url": "NotificationUser.aspx?Id=13790&Mode=0",
+      "published": null,
+      "snippet": "Reserve Bank of India (Local Area Banks - Branch Authorisation) Amendment Directions, 2026",
+      "hash": "sha1:27c4d5d892b7fc23"
+    },
+    {
+      "source": "rbi_circulars",
+      "source_type": "page",
+      "title": "Reserve Bank of India (Payments Banks - Branch Authorisation) Amendment Directions, 2026",
+      "url": "NotificationUser.aspx?Id=13789&Mode=0",
+      "published": null,
+      "snippet": "Reserve Bank of India (Payments Banks - Branch Authorisation) Amendment Directions, 2026",
+      "hash": "sha1:ef50dc9a27f3c2cf"
+    },
+    {
+      "source": "rbi_circulars",
+      "source_type": "page",
+      "title": "Reserve Bank of India (Small Finance Banks - Branch Authorisation) Amendment Directions, 2026",
+      "url": "NotificationUser.aspx?Id=13788&Mode=0",
+      "published": null,
+      "snippet": "Reserve Bank of India (Small Finance Banks - Branch Authorisation) Amendment Directions, 2026",
+      "hash": "sha1:79805fa894b86399"
+    },
+    {
+      "source": "rbi_circulars",
+      "source_type": "page",
+      "title": "Reserve Bank of India (Commercial Banks - Branch Authorisation) Amendment Directions, 2026",
+      "url": "NotificationUser.aspx?Id=13787&Mode=0",
+      "published": null,
+      "snippet": "Reserve Bank of India (Commercial Banks - Branch Authorisation) Amendment Directions, 2026",
+      "hash": "sha1:a23789c814504608"
+    },
+    {
+      "source": "rbi_circulars",
+      "source_type": "page",
+      "title": "Swap Facility for FCNR (B) Deposits",
+      "url": "NotificationUser.aspx?Id=13786&Mode=0",
+      "published": null,
+      "snippet": "Swap Facility for FCNR (B) Deposits",
+      "hash": "sha1:840ad4c0cc185845"
+    }
+  ]
+}
