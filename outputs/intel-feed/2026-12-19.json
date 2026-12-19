@@ -1,0 +1,15 @@
+{
+  "run_at": "2026-12-19T09:49:33Z",
+  "sources_polled": 13,
+  "sources_failed": [
+    "harvey",
+    "jhana",
+    "spellbook",
+    "casetext_cocounsel",
+    "lexoo",
+    "meity_dpdp",
+    "rbi_circulars",
+    "startup_india_seed"
+  ],
+  "entries": []
+}
