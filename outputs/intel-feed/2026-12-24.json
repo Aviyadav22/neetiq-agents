@@ -1,0 +1,86 @@
+{
+  "run_at": "2026-12-24T08:12:17Z",
+  "sources_polled": 13,
+  "sources_failed": [
+    "harvey",
+    "jhana",
+    "spellbook",
+    "casetext_cocounsel",
+    "meity_dpdp",
+    "startup_india_seed"
+  ],
+  "entries": [
+    {
+      "source": "rbi_circulars",
+      "source_type": "page",
+      "title": "Reserve Bank of India (Asset Reconstruction Companies) Second Amendment Directions, 2026",
+      "url": "NotificationUser.aspx?Id=13805&Mode=0",
+      "published": null,
+      "snippet": "Reserve Bank of India (Asset Reconstruction Companies) Second Amendment Directions, 2026",
+      "hash": "sha1:12a6729dedadeaf5"
+    },
+    {
+      "source": "rbi_circulars",
+      "source_type": "page",
+      "title": "Reserve Bank of India (Credit Information Companies) Amendment Directions, 2026",
+      "url": "NotificationUser.aspx?Id=13804&Mode=0",
+      "published": null,
+      "snippet": "Reserve Bank of India (Credit Information Companies) Amendment Directions, 2026",
+      "hash": "sha1:0d210782452f040e"
+    },
+    {
+      "source": "rbi_circulars",
+      "source_type": "page",
+      "title": "Reserve Bank of India (Non-Banking Financial Companies - Governance) Second Amendment Directions, 2026",
+      "url": "NotificationUser.aspx?Id=13803&Mode=0",
+      "published": null,
+      "snippet": "Reserve Bank of India (Non-Banking Financial Companies - Governance) Second Amendment Directions, 2026",
+      "hash": "sha1:01c90a5b68505c0f"
+    },
+    {
+      "source": "rbi_circulars",
+      "source_type": "page",
+      "title": "Reserve Bank of India (Rural Co-operative Banks - Governance) Second Amendment Directions, 2026",
+      "url": "NotificationUser.aspx?Id=13802&Mode=0",
+      "published": null,
+      "snippet": "Reserve Bank of India (Rural Co-operative Banks - Governance) Second Amendment Directions, 2026",
+      "hash": "sha1:a05f883b3449e6af"
+    },
+    {
+      "source": "rbi_circulars",
+      "source_type": "page",
+      "title": "Reserve Bank of India (Urban Co-operative Banks - Governance) Second Amendment Directions, 2026",
+      "url": "NotificationUser.aspx?Id=13801&Mode=0",
+      "published": null,
+      "snippet": "Reserve Bank of India (Urban Co-operative Banks - Governance) Second Amendment Directions, 2026",
+      "hash": "sha1:6c6de9c965c4d451"
+    },
+    {
+      "source": "rbi_circulars",
+      "source_type": "page",
+      "title": "Reserve Bank of India (All India Financial Institutions - Miscellaneous) Amendment Directions, 2026",
+      "url": "NotificationUser.aspx?Id=13800&Mode=0",
+      "published": null,
+      "snippet": "Reserve Bank of India (All India Financial Institutions - Miscellaneous) Amendment Directions, 2026",
+      "hash": "sha1:ba90bc28597f9253"
+    },
+    {
+      "source": "rbi_circulars",
+      "source_type": "page",
+      "title": "Reserve Bank of India (Regional Rural Banks - Governance) Amendment Directions, 2026",
+      "url": "NotificationUser.aspx?Id=13799&Mode=0",
+      "published": null,
+      "snippet": "Reserve Bank of India (Regional Rural Banks - Governance) Amendment Directions, 2026",
+      "hash": "sha1:e1139ab61e1ed183"
+    },
+    {
+      "source": "rbi_circulars",
+      "source_type": "page",
+      "title": "Reserve Bank of India (Local Area Banks - Governance) Second Amendment Directions, 2026",
+      "url": "NotificationUser.aspx?Id=13798&Mode=0",
+      "published": null,
+      "snippet": "Reserve Bank of India (Local Area Banks - Governance) Second Amendment Directions, 2026",
+      "hash": "sha1:20565fd262b475ac"
+    }
+  ]
+}
