@@ -1,0 +1,86 @@
+{
+  "run_at": "2026-12-30T08:56:15Z",
+  "sources_polled": 13,
+  "sources_failed": [
+    "harvey",
+    "jhana",
+    "spellbook",
+    "casetext_cocounsel",
+    "meity_dpdp",
+    "startup_india_seed"
+  ],
+  "entries": [
+    {
+      "source": "rbi_circulars",
+      "source_type": "page",
+      "title": "Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+      "url": "NotificationUser.aspx?Id=13818&Mode=0",
+      "published": null,
+      "snippet": "Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+      "hash": "sha1:3294c4f86158af36"
+    },
+    {
+      "source": "rbi_circulars",
+      "source_type": "page",
+      "title": "Reserve Bank of India (Urban Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+      "url": "NotificationUser.aspx?Id=13817&Mode=0",
+      "published": null,
+      "snippet": "Reserve Bank of India (Urban Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+      "hash": "sha1:4abce2e70e218a98"
+    },
+    {
+      "source": "rbi_circulars",
+      "source_type": "page",
+      "title": "Reserve Bank of India (Regional Rural Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+      "url": "NotificationUser.aspx?Id=13816&Mode=0",
+      "published": null,
+      "snippet": "Reserve Bank of India (Regional Rural Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+      "hash": "sha1:87f00457cbdc3431"
+    },
+    {
+      "source": "rbi_circulars",
+      "source_type": "page",
+      "title": "Reserve Bank of India (Local Area Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+      "url": "NotificationUser.aspx?Id=13815&Mode=0",
+      "published": null,
+      "snippet": "Reserve Bank of India (Local Area Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+      "hash": "sha1:21bf6e1c8d5a8d4d"
+    },
+    {
+      "source": "rbi_circulars",
+      "source_type": "page",
+      "title": "Reserve Bank of India (Payments Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+      "url": "NotificationUser.aspx?Id=13814&Mode=0",
+      "published": null,
+      "snippet": "Reserve Bank of India (Payments Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+      "hash": "sha1:90dcc80df94c0b12"
+    },
+    {
+      "source": "rbi_circulars",
+      "source_type": "page",
+      "title": "Reserve Bank of India (Small Finance Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+      "url": "NotificationUser.aspx?Id=13813&Mode=0",
+      "published": null,
+      "snippet": "Reserve Bank of India (Small Finance Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+      "hash": "sha1:585c6846d65fc0a4"
+    },
+    {
+      "source": "rbi_circulars",
+      "source_type": "page",
+      "title": "Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+      "url": "NotificationUser.aspx?Id=13812&Mode=0",
+      "published": null,
+      "snippet": "Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+      "hash": "sha1:34feb67c72daa0a0"
+    },
+    {
+      "source": "rbi_circulars",
+      "source_type": "page",
+      "title": "Government Sponsored Schemes - Implementation",
+      "url": "NotificationUser.aspx?Id=13811&Mode=0",
+      "published": null,
+      "snippet": "Government Sponsored Schemes - Implementation",
+      "hash": "sha1:e571291b80859c1e"
+    }
+  ]
+}
