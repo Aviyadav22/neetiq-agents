@@ -1,0 +1,13 @@
+{
+  "run_at": "2027-01-01T09:13:06Z",
+  "sources_polled": 13,
+  "sources_failed": [
+    "harvey",
+    "jhana",
+    "spellbook",
+    "casetext_cocounsel",
+    "meity_dpdp",
+    "startup_india_seed"
+  ],
+  "entries": []
+}
